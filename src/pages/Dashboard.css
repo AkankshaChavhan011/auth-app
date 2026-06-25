@@ -1,0 +1,151 @@
+.dashboard-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 3rem 1rem;
+  background: #0a0a14;
+}
+
+.dashboard-card {
+  background: #13131f;
+  border: 1px solid #ffffff0f;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 580px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #a78bfa25;
+  border: 2px solid #a78bfa50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #a78bfa;
+  flex-shrink: 0;
+}
+
+.dashboard-header h1 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #f0f0ff;
+  margin: 0 0 0.2rem;
+}
+
+.user-email {
+  font-size: 0.85rem;
+  color: #8888aa;
+  margin: 0;
+}
+
+.info-box {
+  background: #0a0a14;
+  border: 1px solid #ffffff0a;
+  border-radius: 10px;
+  padding: 1.2rem;
+}
+
+.info-box h3 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #a78bfa;
+  margin: 0 0 1rem;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ffffff06;
+  gap: 1rem;
+}
+
+.info-row:last-child { border-bottom: none; }
+
+.info-label {
+  font-size: 0.8rem;
+  color: #8888aa;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.info-value {
+  font-size: 0.78rem;
+  color: #c0c0d8;
+  word-break: break-all;
+  text-align: right;
+}
+
+.lesson-box {
+  background: #a78bfa08;
+  border: 1px solid #a78bfa20;
+  border-radius: 10px;
+  padding: 1.2rem;
+}
+
+.lesson-box h3 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #a78bfa;
+  margin: 0 0 0.8rem;
+}
+
+.lesson-box ol {
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.lesson-box li {
+  font-size: 0.82rem;
+  color: #8888aa;
+  line-height: 1.6;
+}
+
+.lesson-box strong { color: #c0c0d8; }
+
+.lesson-tip {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: #22c55e;
+  background: #22c55e10;
+  border: 1px solid #22c55e20;
+  border-radius: 6px;
+  padding: 0.6rem 0.8rem;
+}
+
+.btn-logout {
+  background: transparent;
+  border: 1px solid #ff444430;
+  color: #ff7777;
+  padding: 0.65rem;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.btn-logout:hover {
+  background: #ff444415;
+  border-color: #ff444460;
+}
